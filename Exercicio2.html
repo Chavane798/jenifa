@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Exercicio aula2</h1>
+    <div>
+        <h2> Imagem</h2>
+        <img src="./public/foto1.jpg"
+        srcset="./public/foto1.jpg 400px,
+                ./public/foto1.jpg 800px,
+                ./public/foto1.jpg 1600px"
+        sizes="(max-width:400px) 100px, 600px"
+        alt="Paisagem"/>
+
+    </div>
+    <hr>
+    <br>
+    <br>
+    <div>
+        <h2>Tabela</h2>
+        <table>
+            <caption>Tabela de Profissionais</caption>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Profissão</th>
+            </tr>
+            <tr>
+                <td>João</td>
+                <td>25</td>
+                <td>Engenheiro</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>30</td>
+                <td>Médica</td>
+            </tr>
+            <tr>
+                <td>Carlos</td>
+                <td>28</td>
+                <td>Professor</td>
+            </tr>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Melhores profissionais</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <hr>
+    <br>
+    <br>
+    <h2>Formulário de Contato</h2>
+    <div >
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" name="email" required>
+            <br>
+            <br>
+            <label for="telephone">Celular:</label>
+            <input type="tel" name="telephone" required>
+            <br>
+            <br>
+            <label for="message">Mensagem:</label> <br>
+            <textarea name="message" id="message" cols="30" rows="10" required></textarea>
+            <br>
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+    <hr>
+    <br>
+    <br>
+    <div>
+        <h2>Video</h2>
+        
+    </div>
+</body>
+</html>
